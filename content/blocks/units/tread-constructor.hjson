@@ -1,0 +1,35 @@
+name: "Tread Constructor"
+description: "Constructs hunt units with treads to move over flat terrain and attack enemies."
+type: UnitFactory
+health: 840
+size: 3
+configurable: false
+consumes: {
+power: 4.5
+}
+plans: [
+  {
+    unit: hunt
+    requirements: [
+      iron/60
+      silicon/20
+    ]
+    time: 1200
+  }
+]
+category: units
+requirements: [
+  steel/60
+  silicon/100
+  graphite/200
+  quartz/100
+]
+research: {
+  parent: core-drop
+}
+researchCost: [
+  steel/300
+  silicon/500
+  graphite/1000
+  quartz/500
+],

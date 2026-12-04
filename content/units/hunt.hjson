@@ -19,6 +19,10 @@ treadRects: [
   height: 32
   }
 ]
+research: {
+        parent: tread-constructor
+        requiresUnlock: false
+}
 weapons: [
   {
     x: 0
